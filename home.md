@@ -1,6 +1,6 @@
 i will briefly explain how the code works here
 
-the scripts main purpose is to restart the games automatically after the set match time using keyboard inputs through the Windows API using pywin32 module. the reason i wrote this version in a single file was purely because it was easier for newbies to setup and run as i have not precompiled it and never properly released it on github. this version is a temporary release, a complete rewrite with better code organization and actual compiled releases is under development (sort of)
+the scripts main purpose is to restart the games automatically after the set match time using keyboard inputs through the Windows API using pywin32 module. the reason i wrote this version in a single file was purely because it was easier for newbies to setup and run as i have not compiled it and never properly released it on github. this version is a temporary release, a complete rewrite with better code organization and actual compiled releases is under development (sort of)
 
 ## under the hood
 every element in the gui has a description if you hover over them!
